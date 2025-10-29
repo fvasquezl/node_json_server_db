@@ -1,0 +1,70 @@
+{
+  "profesores": [
+    {
+      "nombre": "Faustino",
+      "apellido": "vasquez",
+      "materias": [
+        {
+          "nombre": "Matematicas"
+        },
+        {
+          "nombre": "Fisica"
+        },
+        {
+          "nombre": "Quimica"
+        }
+      ],
+      "id": "583f"
+    },
+    {
+      "id": "95d5",
+      "nombre": "Sebastian",
+      "apellido": "Vasquez",
+      "materias": [
+        {
+          "nombre": "Javascript"
+        },
+        {
+          "nombre": "Node"
+        },
+        {
+          "nombre": "PHP"
+        }
+      ]
+    }
+  ],
+  "alumnos": [
+    {
+      "nombre": "Juan",
+      "apellido": "Perez",
+      "promedio": 8.2,
+      "id": "81fe"
+    },
+    {
+      "nombre": "Maria",
+      "apellido": "juarez",
+      "promedio": 9.1,
+      "id": "22ad"
+    }
+  ],
+  "cursos": [
+    {
+      "nombre": "React JS",
+      "duracion": 5,
+      "dificultad": "intermedio",
+      "id": "5db9"
+    },
+    {
+      "nombre": "Angular JS",
+      "duracion": 3,
+      "dificultad": "avanzado",
+      "id": "f5d3"
+    },
+    {
+      "nombre": "Node JS",
+      "duracion": 2,
+      "dificultad": "intermedio",
+      "id": "1e6f"
+    }
+  ]
+}
